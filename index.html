@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOJIB MAHMUD | Payment QR</title>
+<style>
+:root{color-scheme:light;--green:#087a55;--ink:#17352c;--muted:#61736c}
+*{box-sizing:border-box}body{margin:0;background:#f3f7f5;color:var(--ink);font-family:system-ui,"Noto Sans Bengali",sans-serif}
+main{max-width:680px;margin:auto;padding:24px 16px 40px}
+header{text-align:center;padding:24px 12px;background:#e5f3ec;border-radius:22px;margin-bottom:18px}
+h1{margin:0 0 8px;font-size:27px}p{margin:0;color:var(--muted)}
+.note{font-size:13px;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border:1px solid #dce8e2;border-radius:18px;padding:16px;text-align:center;box-shadow:0 4px 14px #183b2a0a}
+.card h2{font-size:17px;margin:0 0 12px}
+.card img{width:100%;height:auto;display:block;border-radius:10px;background:#fff}
+.full{grid-column:1/-1}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px 8px}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>SOJIB MAHMUD</h1>
+<p>এক জায়গায় পেমেন্ট QR</p>
+<p class="note">আপনার পছন্দের অ্যাপ/সেবার QR খুলে স্ক্যান করুন।</p>
+</header>
+<section class="grid">
+<article class="card"><h2>bKash</h2><img src="bkash.png" alt="bKash payment QR"></article>
+<article class="card"><h2>Upay</h2><img src="upay.png" alt="Upay payment QR"></article>
+<article class="card"><h2>Islami Bank / mCash</h2><img src="islami-bank-mcash.png" alt="Islami Bank mCash payment QR"></article>
+<article class="card"><h2>CellFin</h2><img src="cellfin.png" alt="CellFin payment QR"></article>
+</section>
+<footer>
+এই পেজটি শুধু আপনার দেওয়া আলাদা QR কোডগুলো এক জায়গায় দেখায়। এটি QR-গুলোকে একক ব্যাংকিং QR-এ রূপান্তর করে না বা পেমেন্ট স্বয়ংক্রিয়ভাবে রাউট করে না। টাকা পাঠানোর আগে প্রাপকের নাম ও তথ্য যাচাই করুন।
+</footer>
+</main>
+</body>
+</html>
